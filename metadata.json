@@ -1,0 +1,6 @@
+{
+  "name": "Kira: Traductor de Llanto",
+  "description": "Aplicación bilingüe que traduce el llanto de tu bebé en necesidades reales (hambre, sueño, gases) usando IA, diseñada y desarrollada por Marta Woodall - Matrona.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["audio_analysis", "ai_translation"]
+}
